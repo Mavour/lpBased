@@ -1,0 +1,14 @@
+{
+  "positions": [
+    {
+      "enabled": false,
+      "tokenId": 12345,
+      "poolAddress": "0x0000000000000000000000000000000000000000",
+      "token0Symbol": "WETH",
+      "token1Symbol": "MEME",
+      "feeTier": 10000,
+      "strategy": "wide",
+      "notes": "replace with a real Aerodrome CL NFT position"
+    }
+  ]
+}
